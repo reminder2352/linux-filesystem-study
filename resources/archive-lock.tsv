@@ -1,0 +1,7 @@
+name	commit	url	archived_at
+bcc	329c4922402e3963f6ecff947a22e4d8df423d6c	https://github.com/iovisor/bcc.git	2026-12-05
+libfuse	a007dfb1f8b1545b2b6501e59e39fd30889f1cba	https://github.com/libfuse/libfuse.git	2026-12-05
+linux-insides	54421385086f75081f6af353e3b46cb3896aca24	https://github.com/0xAX/linux-insides.git	2026-12-05
+linux-kernel-labs	0e83a31903025ffccda89bd9e7c871c827f8e503	https://github.com/linux-kernel-labs/linux-kernel-labs.github.io.git	2026-12-05
+perf-tools	cb42511b963a8dd2d8fcca400174c8d5d33a1f37	https://github.com/brendangregg/perf-tools.git	2026-12-05
+simplefs	4f9e6dc2a2d1cdbe5a697ccb35c6c4d5c8926951	https://github.com/sysprog21/simplefs.git	2026-12-05

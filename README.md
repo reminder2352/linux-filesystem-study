@@ -2,7 +2,7 @@
 
 这是一套面向初学者、适合工作间隙阅读的本地索引。重点不是一次收藏很多资料，而是按“日常使用 → 磁盘与挂载 → VFS 抽象 → 具体文件系统 → 动手观察”的顺序建立模型。
 
-## 五课图文教程
+## 十课图文教程
 
 | 课时 | 主题 | 读完能够 |
 |---|---|---|
@@ -11,8 +11,22 @@
 | [第 3 课](lessons/03-storage-and-mounting.md) | 存储栈与挂载 | 区分磁盘、分区、文件系统和挂载点 |
 | [第 4 课](lessons/04-vfs-and-path-lookup.md) | VFS 与路径查找 | 说清 `open()` 如何经过 dentry、inode 和具体文件系统 |
 | [第 5 课](lessons/05-ext4-journal-and-virtual-filesystems.md) | ext4、日志与虚拟文件系统 | 理解 ext4 基本布局、崩溃一致性和常见虚拟文件系统 |
+| [第 6 课](lessons/06-page-cache-and-io.md) | 页缓存与文件 I/O | 看懂一次读写如何经过缓存、回写与存储设备 |
+| [第 7 课](lessons/07-consistency-and-recovery.md) | 一致性、检查与恢复 | 理解崩溃后的恢复边界，并安全使用检查工具 |
+| [第 8 课](lessons/08-overlayfs-and-containers.md) | OverlayFS 与容器存储 | 理解镜像层、可写层、copy-up 和挂载传播 |
+| [第 9 课](lessons/09-fuse-hands-on.md) | FUSE 用户态文件系统 | 看懂请求链路，并完成一个最小只读文件系统设计 |
+| [第 10 课](lessons/10-observability-and-troubleshooting.md) | 观测与故障排查 | 用一套固定流程定位空间、延迟和占用问题 |
 
-建议按顺序阅读。每课约 30–45 分钟，其中实验部分需要 Linux 或 WSL。
+建议按顺序阅读。每课约 30–50 分钟，其中实验部分需要 Linux 或 WSL。
+
+## GitHub 学习仓库档案
+
+- [精选仓库与阅读顺序](resources/github-projects.md)
+- [机器可读归档清单](resources/archive-manifest.tsv)
+- [本次本地归档的提交锁定表](resources/archive-lock.tsv)
+- [本地同步脚本](scripts/sync-learning-repos.ps1)
+
+第三方仓库不会复制进本仓库。清单记录来源和用途，脚本按需浅克隆到被忽略的 `.archives/` 目录，避免混淆许可证和让主仓库膨胀。
 
 ## 从这里开始
 

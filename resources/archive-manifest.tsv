@@ -1,0 +1,8 @@
+name	repository	url	branch	archive	focus
+linux-kernel-labs	linux-kernel-labs/linux-kernel-labs.github.io	https://github.com/linux-kernel-labs/linux-kernel-labs.github.io.git	master	clone	内核实验与文件系统练习
+libfuse	libfuse/libfuse	https://github.com/libfuse/libfuse.git	master	clone	FUSE 参考实现与示例
+simplefs	sysprog21/simplefs	https://github.com/sysprog21/simplefs.git	master	clone	最小内核态文件系统
+linux-insides	0xAX/linux-insides	https://github.com/0xAX/linux-insides.git	master	clone	内核背景知识
+perf-tools	brendangregg/perf-tools	https://github.com/brendangregg/perf-tools.git	master	clone	ftrace/perf 观测工具
+bcc	iovisor/bcc	https://github.com/iovisor/bcc.git	master	clone	eBPF 文件与块 I/O 观测
+linux	torvalds/linux	https://github.com/torvalds/linux.git	master	reference_only	官方内核源码与文件系统文档
