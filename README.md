@@ -4,7 +4,7 @@
 
 ## 学习工具
 
-- [对话文档归档 skill](skills/archive-conversation/SKILL.md) 将讨论整理成笔记，也供后续专题 skill 复用。
+- [文档归档约定](skills/doc/SKILL.md)：对话开头输入 `$doc` 即可加载，后续归档沿用同一套规范。
 
 ## Linux 文件系统十课图文教程
 
