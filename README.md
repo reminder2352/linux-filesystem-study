@@ -5,6 +5,7 @@
 ## 学习工具
 
 - [文档归档约定](skills/doc/SKILL.md)：对话开头输入 `$doc` 即可加载，后续归档沿用同一套规范。
+- [UT 用例约定](skills/ut/SKILL.md)：使用 `$ut` 编写或审查 DFS Service 单元测试。
 
 ## Linux 文件系统十课图文教程
 
